@@ -17,13 +17,13 @@ def check_ransomware_behavior(path):
     for ext in SUSPICIOUS_EXTENSIONS:
         if path.lower().endswith(ext):
             log_warning(f"Suspicious Extension Detected: {path}")
-            print(f"⚠️ Suspicious Extension Detected: {path}")
+            print(f"WARNING: Suspicious Extension Detected: {path}")
 
     # Entropy check
     entropy = calculate_entropy(path)
     if entropy > ENTROPY_THRESHOLD:
         log_warning(f"High Entropy Detected ({entropy:.2f}): {path}")
-        print(f"⚠️ High Entropy Detected ({entropy:.2f}) → Possible Encryption: {path}")
+        print(f"WARNING: High Entropy Detected ({entropy:.2f}) -> Possible Encryption: {path}")
 
     # Bulk modification check
     modification_times.append(time.time())
@@ -33,4 +33,4 @@ def check_ransomware_behavior(path):
 
     if len(modification_times) > MODIFICATION_THRESHOLD:
         log_critical("POSSIBLE RANSOMWARE ACTIVITY DETECTED")
-        print("\n🚨 POSSIBLE RANSOMWARE ACTIVITY DETECTED 🚨\n")
+        print("\nALERT: POSSIBLE RANSOMWARE ACTIVITY DETECTED\n")

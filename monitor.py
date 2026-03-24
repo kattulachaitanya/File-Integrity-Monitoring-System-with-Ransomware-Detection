@@ -17,10 +17,10 @@ class MonitorHandler(FileSystemEventHandler):
         if old_hash:
             if old_hash != file_hash:
                 log_warning(f"File Modified: {path}")
-                print(f"[!] File Modified: {path}")
+                print(f"File Modified: {path}")
         else:
             log_info(f"New File Created: {path}")
-            print(f"[+] New File: {path}")
+            print(f"New File: {path}")
 
 
         insert_or_update_file(path, file_hash)
@@ -38,9 +38,9 @@ class MonitorHandler(FileSystemEventHandler):
     def on_deleted(self, event):
         if not event.is_directory:
             log_warning(f"File Deleted: {event.src_path}")
-            print(f"[!] File Deleted: {event.src_path}")
+            print(f"File Deleted: {event.src_path}")
 
     def on_moved(self, event):
         if not event.is_directory:
             log_warning(f"File Renamed: {event.src_path} → {event.dest_path}")
-            print(f"[!] File Renamed: {event.src_path} → {event.dest_path}")
+            print(f"File Renamed: {event.src_path} → {event.dest_path}")

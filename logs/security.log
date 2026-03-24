@@ -1,0 +1,19 @@
+2026-03-24 23:03:25,151 | INFO | package: mysql.connector.plugins
+2026-03-24 23:03:25,151 | INFO | plugin_name: caching_sha2_password
+2026-03-24 23:03:25,151 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-03-24 23:07:38,067 | INFO | package: mysql.connector.plugins
+2026-03-24 23:07:38,067 | INFO | plugin_name: caching_sha2_password
+2026-03-24 23:07:38,067 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-03-24 23:09:59,779 | INFO | package: mysql.connector.plugins
+2026-03-24 23:09:59,779 | INFO | plugin_name: caching_sha2_password
+2026-03-24 23:09:59,780 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-03-24 23:13:49,294 | INFO | package: mysql.connector.plugins
+2026-03-24 23:13:49,297 | INFO | plugin_name: caching_sha2_password
+2026-03-24 23:13:49,297 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-03-24 23:14:02,493 | WARNING | File Modified: test_monitor\test.txt
+2026-03-24 23:14:20,441 | INFO | New File Created: test_monitor\test.encrypted
+2026-03-24 23:14:20,515 | WARNING | Suspicious Extension Detected: test_monitor\test.encrypted
+2026-03-24 23:14:20,641 | WARNING | Suspicious Extension Detected: test_monitor\test.encrypted
+2026-03-24 23:14:44,299 | INFO | New File Created: test_monitor\high_entropy.txt
+2026-03-24 23:14:44,382 | WARNING | High Entropy Detected (7.79): test_monitor\high_entropy.txt
+2026-03-24 23:14:44,508 | WARNING | High Entropy Detected (7.79): test_monitor\high_entropy.txt
