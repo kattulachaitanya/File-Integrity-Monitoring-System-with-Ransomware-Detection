@@ -1,4 +1,4 @@
-MONITOR_PATH = "C:\\Users\\Public\\test_folder"
+MONITOR_PATH = "C:\\Users\\kattu\\Documents"
 
 MODIFICATION_THRESHOLD = 5
 TIME_WINDOW = 10
