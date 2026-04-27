@@ -12,18 +12,21 @@ modification_times = []
 
 def check_ransomware_behavior(path):
     global modification_times
+    is_suspicious = False
 
     # Suspicious extension
     for ext in SUSPICIOUS_EXTENSIONS:
         if path.lower().endswith(ext):
             log_warning(f"Suspicious Extension Detected: {path}")
             print(f"WARNING: Suspicious Extension Detected: {path}")
+            is_suspicious = True
 
     # Entropy check
     entropy = calculate_entropy(path)
     if entropy > ENTROPY_THRESHOLD:
         log_warning(f"High Entropy Detected ({entropy:.2f}): {path}")
         print(f"WARNING: High Entropy Detected ({entropy:.2f}) -> Possible Encryption: {path}")
+        is_suspicious = True
 
     # Bulk modification check
     modification_times.append(time.time())
@@ -34,3 +37,6 @@ def check_ransomware_behavior(path):
     if len(modification_times) > MODIFICATION_THRESHOLD:
         log_critical("POSSIBLE RANSOMWARE ACTIVITY DETECTED")
         print("\nALERT: POSSIBLE RANSOMWARE ACTIVITY DETECTED\n")
+        is_suspicious = True
+
+    return is_suspicious

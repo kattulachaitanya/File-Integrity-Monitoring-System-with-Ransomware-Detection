@@ -17,3 +17,302 @@
 2026-03-24 23:14:44,299 | INFO | New File Created: test_monitor\high_entropy.txt
 2026-03-24 23:14:44,382 | WARNING | High Entropy Detected (7.79): test_monitor\high_entropy.txt
 2026-03-24 23:14:44,508 | WARNING | High Entropy Detected (7.79): test_monitor\high_entropy.txt
+2026-03-24 23:19:06,771 | INFO | package: mysql.connector.plugins
+2026-03-24 23:19:06,771 | INFO | plugin_name: caching_sha2_password
+2026-03-24 23:19:06,771 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-03-26 09:58:24,983 | INFO | package: mysql.connector.plugins
+2026-03-26 09:58:24,984 | INFO | plugin_name: caching_sha2_password
+2026-03-26 09:58:24,984 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-03-26 09:58:54,707 | WARNING | File Renamed: C:\Users\Public\test_folder\New Text Document.txt \u2192 C:\Users\Public\test_folder\newtextdoc.txt.txt
+2026-03-26 10:15:07,017 | WARNING | File Deleted: C:\Users\Public\test_folder\newtextdoc.txt.txt
+2026-04-27 20:43:26,512 | INFO | package: mysql.connector.plugins
+2026-04-27 20:43:26,513 | INFO | plugin_name: caching_sha2_password
+2026-04-27 20:43:26,513 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-04-27 20:44:04,944 | INFO | package: mysql.connector.plugins
+2026-04-27 20:44:04,944 | INFO | plugin_name: caching_sha2_password
+2026-04-27 20:44:04,944 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-04-27 20:51:30,830 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-04-27 20:51:30,830 | INFO | [33mPress CTRL+C to quit[0m
+2026-04-27 20:51:35,498 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:35] "GET / HTTP/1.1" 200 -
+2026-04-27 20:51:35,558 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:35] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:35,597 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-27 20:51:37,573 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:37] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:39,559 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:39] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:41,564 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:41] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:43,565 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:43] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:45,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:45] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:47,925 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:47] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:49,947 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:49] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:51,932 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:51] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:53,932 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:53] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:55,921 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:55] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:57,931 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:57] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:51:59,928 | INFO | 127.0.0.1 - - [27/Apr/2026 20:51:59] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:01,927 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:01] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:03,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:03] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:05,933 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:05] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:07,921 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:07] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:09,924 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:09] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:11,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:11] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:13,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:13] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:15,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:15] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:17,927 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:17] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:19,937 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:19] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:21,925 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:21] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:23,926 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:23] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:25,931 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:25] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:27,933 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:27] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:29,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:29] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:31,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:31] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:33,921 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:33] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:35,926 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:35] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:37,931 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:37] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:39,926 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:39] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:52:41,932 | INFO | 127.0.0.1 - - [27/Apr/2026 20:52:41] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:53:37,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:53:37] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:53:43,416 | INFO | 127.0.0.1 - - [27/Apr/2026 20:53:43] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:53:43,565 | INFO | 127.0.0.1 - - [27/Apr/2026 20:53:43] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:53:44,962 | INFO | 127.0.0.1 - - [27/Apr/2026 20:53:44] "GET / HTTP/1.1" 200 -
+2026-04-27 20:53:45,001 | INFO | 127.0.0.1 - - [27/Apr/2026 20:53:45] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:53:47,017 | INFO | 127.0.0.1 - - [27/Apr/2026 20:53:47] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:53:50,364 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-04-27 20:53:50,364 | INFO | [33mPress CTRL+C to quit[0m
+2026-04-27 20:53:52,428 | INFO | 127.0.0.1 - - [27/Apr/2026 20:53:52] "GET / HTTP/1.1" 200 -
+2026-04-27 20:53:52,488 | INFO | 127.0.0.1 - - [27/Apr/2026 20:53:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:53:54,492 | INFO | 127.0.0.1 - - [27/Apr/2026 20:53:54] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:53:56,490 | INFO | 127.0.0.1 - - [27/Apr/2026 20:53:56] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:53:58,493 | INFO | 127.0.0.1 - - [27/Apr/2026 20:53:58] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:00,503 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:00] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:02,491 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:02] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:04,936 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:04] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:06,925 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:06] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:08,929 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:08] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:10,929 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:10] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:12,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:12] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:14,933 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:14] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:16,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:16] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:18,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:18] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:20,932 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:20] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:22,550 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:24,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:24] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:26,936 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:26] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:28,932 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:28] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:30,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:30] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:32,927 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:34,927 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:34] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:36,936 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:36] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:38,926 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:38] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:40,924 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:40] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:42,933 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:42] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:44,930 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:44] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:46,927 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:46] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:48,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:48] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:50,921 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:50] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:52,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:54,921 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:54] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:56,927 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:56] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:54:58,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:54:58] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:00,921 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:00] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:02,936 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:02] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:04,931 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:04] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:06,933 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:06] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:08,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:08] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:10,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:10] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:12,932 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:12] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:14,928 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:14] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:16,925 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:16] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:18,921 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:18] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:20,933 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:20] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:22,928 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:32,847 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:34,495 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:34] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:36,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:36] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:38,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:38] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:40,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:40] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:42,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:42] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:44,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:44] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:46,926 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:46] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:48,929 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:48] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:50,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:50] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:52,928 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:54,925 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:54] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:56,925 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:56] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:55:58,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:55:58] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:00,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:00] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:02,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:02] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:04,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:04] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:06,936 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:06] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:08,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:08] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:10,926 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:10] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:12,921 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:12] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:14,930 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:14] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:16,922 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:16] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:18,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:18] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:20,924 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:20] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:22,926 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:24,922 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:24] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:26,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:26] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:28,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:28] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:30,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:30] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:32,921 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:34,495 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:34] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:36,495 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:36] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:38,925 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:38] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:40,922 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:40] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:42,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:42] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:44,925 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:44] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:46,930 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:46] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:48,927 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:48] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:50,924 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:50] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:52,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:54,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:54] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:56,924 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:56] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:56:58,929 | INFO | 127.0.0.1 - - [27/Apr/2026 20:56:58] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:00,925 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:00] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:02,928 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:02] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:04,927 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:04] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:06,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:06] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:08,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:08] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:10,932 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:10] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:12,920 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:12] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:14,935 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:14] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:16,930 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:16] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:18,927 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:18] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:20,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:20] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:22,920 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:24,933 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:24] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:26,932 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:26] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:28,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:28] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:30,923 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:30] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:32,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:34,933 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:34] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:57:37,931 | INFO | 127.0.0.1 - - [27/Apr/2026 20:57:37] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:58:37,926 | INFO | 127.0.0.1 - - [27/Apr/2026 20:58:37] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:58:45,793 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-04-27 20:58:45,793 | INFO | [33mPress CTRL+C to quit[0m
+2026-04-27 20:58:50,030 | INFO | 127.0.0.1 - - [27/Apr/2026 20:58:50] "GET / HTTP/1.1" 200 -
+2026-04-27 20:58:50,092 | INFO | 127.0.0.1 - - [27/Apr/2026 20:58:50] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:58:52,098 | INFO | 127.0.0.1 - - [27/Apr/2026 20:58:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:58:54,102 | INFO | 127.0.0.1 - - [27/Apr/2026 20:58:54] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:58:56,094 | INFO | 127.0.0.1 - - [27/Apr/2026 20:58:56] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:58:58,098 | INFO | 127.0.0.1 - - [27/Apr/2026 20:58:58] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:00,098 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:00] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:02,096 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:02] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:04,099 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:04] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:05,589 | WARNING | File Renamed: C:\Users\kattu\Documents\FIM_Test_folder\New Text Document.txt \u2192 C:\Users\kattu\Documents\FIM_Test_folder\New file.txt
+2026-04-27 20:59:06,095 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:06] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:08,094 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:08] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:10,098 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:10] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:12,106 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:12] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:14,105 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:14] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:16,099 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:16] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:17,600 | WARNING | File Renamed: C:\Users\kattu\Documents\FIM_Test_folder\New file.txt \u2192 C:\Users\kattu\Documents\FIM_Test_folder\Hello.txt
+2026-04-27 20:59:18,099 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:18] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:20,095 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:20] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:21,335 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:21] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:22,494 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:22,931 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:24,505 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:24] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:24,925 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:24] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:26,097 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:26] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:28,920 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:28] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:30,933 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:30] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:32,931 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:34,774 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:34] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:36,100 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:36] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:38,106 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:38] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:40,098 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:40] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:42,097 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:42] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:44,095 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:44] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:46,102 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:46] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:48,096 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:48] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:50,097 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:50] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:52,100 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:54,096 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:54] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:56,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:56] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 20:59:58,934 | INFO | 127.0.0.1 - - [27/Apr/2026 20:59:58] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:00,924 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:00] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:02,934 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:02] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:04,932 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:04] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:06,933 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:06] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:08,935 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:08] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:10,930 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:10] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:12,936 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:12] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:14,935 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:14] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:16,932 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:16] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:17,736 | WARNING | File Deleted: C:\Users\kattu\Documents\FIM_Test_folder\Ransom.locked
+2026-04-27 21:00:18,026 | INFO | package: mysql.connector.plugins
+2026-04-27 21:00:18,026 | INFO | plugin_name: caching_sha2_password
+2026-04-27 21:00:18,026 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-04-27 21:00:18,031 | INFO | New File Created: C:\Users\kattu\Documents\FIM_Test_folder\Ransom.locked
+2026-04-27 21:00:18,078 | WARNING | Suspicious Extension Detected: C:\Users\kattu\Documents\FIM_Test_folder\Ransom.locked
+2026-04-27 21:00:18,164 | WARNING | Suspicious Extension Detected: C:\Users\kattu\Documents\FIM_Test_folder\Ransom.locked
+2026-04-27 21:00:18,921 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:18] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:20,931 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:20] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:22,140 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:22] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:24,109 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:24] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:26,102 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:26] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:28,103 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:28] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:30,100 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:30] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:32,094 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:32] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:34,104 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:34] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:36,095 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:36] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:38,108 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:38] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:40,107 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:40] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:42,093 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:42] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:44,107 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:44] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:46,100 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:46] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:48,098 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:48] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:50,103 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:50] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:52,104 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:52] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:54,935 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:54] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:00:56,934 | INFO | 127.0.0.1 - - [27/Apr/2026 21:00:56] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 21:04:22,268 | INFO | package: mysql.connector.plugins
+2026-04-27 21:04:22,269 | INFO | plugin_name: caching_sha2_password
+2026-04-27 21:04:22,269 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-04-27 21:04:22,376 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-04-27 21:04:22,376 | INFO | [33mPress CTRL+C to quit[0m
+2026-04-27 21:04:24,569 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:24] "GET / HTTP/1.1" 200 -
+2026-04-27 21:04:24,629 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:24] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:26,638 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:26] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:28,631 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:28] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:30,634 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:30] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:32,930 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:32] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:34,932 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:34] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:36,931 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:36] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:38,929 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:38] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:40,929 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:40] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:42,928 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:42] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:44,929 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:44] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:46,929 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:46] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:48,930 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:48] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:50,933 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:50] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:52,930 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:52] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:54,927 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:54] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:56,925 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:56] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:04:58,927 | INFO | 127.0.0.1 - - [27/Apr/2026 21:04:58] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:05:00,929 | INFO | 127.0.0.1 - - [27/Apr/2026 21:05:00] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:05:02,929 | INFO | 127.0.0.1 - - [27/Apr/2026 21:05:02] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:05:04,932 | INFO | 127.0.0.1 - - [27/Apr/2026 21:05:04] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:05:06,932 | INFO | 127.0.0.1 - - [27/Apr/2026 21:05:06] "[33mGET /api/status HTTP/1.1[0m" 404 -
+2026-04-27 21:11:26,088 | INFO | package: mysql.connector.plugins
+2026-04-27 21:11:26,088 | INFO | plugin_name: caching_sha2_password
+2026-04-27 21:11:26,088 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-04-27 22:59:20,927 | INFO | package: mysql.connector.plugins
+2026-04-27 22:59:20,928 | INFO | plugin_name: caching_sha2_password
+2026-04-27 22:59:20,928 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-04-27 22:59:21,024 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-04-27 22:59:21,025 | INFO | [33mPress CTRL+C to quit[0m
+2026-04-27 22:59:23,049 | INFO | 127.0.0.1 - - [27/Apr/2026 22:59:23] "GET / HTTP/1.1" 200 -
+2026-04-27 22:59:23,120 | INFO | 127.0.0.1 - - [27/Apr/2026 22:59:23] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 22:59:25,128 | INFO | 127.0.0.1 - - [27/Apr/2026 22:59:25] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 22:59:27,122 | INFO | 127.0.0.1 - - [27/Apr/2026 22:59:27] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 22:59:29,121 | INFO | 127.0.0.1 - - [27/Apr/2026 22:59:29] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 22:59:31,121 | INFO | 127.0.0.1 - - [27/Apr/2026 22:59:31] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 22:59:33,121 | INFO | 127.0.0.1 - - [27/Apr/2026 22:59:33] "GET /api/status HTTP/1.1" 200 -
+2026-04-27 22:59:35,922 | INFO | 127.0.0.1 - - [27/Apr/2026 22:59:35] "GET /api/status HTTP/1.1" 200 -
